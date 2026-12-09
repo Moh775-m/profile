@@ -7,3 +7,49 @@ body{
         display: none;
     }
 }
+/* ===== الوضع الفاتح ===== */
+[data-theme="light"] {
+  --color-bg: #f5f7fa;
+  --color-bg-variant: #ffffff;
+  --color-primary: #2a7fff;
+  --color-primary-variant: rgba(42, 127, 255, 0.1);
+  --color-white: #111111;
+  --color-light: #555555;
+}
+
+[data-theme="light"] body {
+  background: #f5f7fa;
+  color: #111;
+}
+
+[data-theme="light"] .project-card,
+[data-theme="light"] .service-card,
+[data-theme="light"] .skill-card,
+[data-theme="light"] .about-card {
+  background: #ffffff !important;
+  border: 1px solid #e5e5e5 !important;
+  color: #111 !important;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+[data-theme="light"] h1,
+[data-theme="light"] h2,
+[data-theme="light"] h3,
+[data-theme="light"] h4,
+[data-theme="light"] h5 {
+  color: #111 !important;
+}
+
+[data-theme="light"] p,
+[data-theme="light"] small {
+  color: #555 !important;
+}
+
+[data-theme="light"] nav {
+  background: rgba(255,255,255,0.9) !important;
+  backdrop-filter: blur(10px);
+}
+
+[data-theme="light"] nav a {
+  color: #111 !important;
+}
